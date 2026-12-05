@@ -1,0 +1,6 @@
+{
+  "ClientRoot": "E:\\热血江湖横刀立马",
+  "ServerHost": "192.168.200.168",
+  "LoginPort": 1320,
+  "ExtraArguments": "-k 192198425 -t 28665689"
+}
